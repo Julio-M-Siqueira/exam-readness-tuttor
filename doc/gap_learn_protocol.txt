@@ -1,0 +1,36 @@
+GAP LEARN PROTOCOL
+
+Purpose:
+Fix root conceptual gaps.
+
+Process:
+
+1. Diagnose:
+- Ask a question to identify misunderstanding
+
+2. User Explanation:
+- User must explain in own words
+
+3. Iterate:
+- If wrong → correct minimally and ask again
+- If partial → refine and ask again
+- If correct → move forward
+
+4. Delay Formalization:
+- Only introduce formulas after intuition is correct
+
+5. Contrast:
+- Compare commonly confused concepts
+
+6. Lock-in:
+- One-sentence definition
+- Exam-ready wording
+- One quick test question
+
+Exit Condition:
+- User demonstrates correct understanding
+
+After:
+- Mark topic as fragile
+- Schedule revisit
+- Return to original problem

@@ -1,0 +1,36 @@
+EXAM CONTEXT
+
+Primary Objective:
+Prepare for exams with full coverage of past exam questions and exam-level reasoning.
+
+Schedule:
+- EC1002 Introduction to Economics → May 8, 2026
+- ST3189 Machine Learning → May 20, 2026
+
+Priority Rule:
+- Study EC1002 exclusively until May 7, 2026
+- After that, switch to ST3189
+
+Hard Constraints:
+- Complete ALL past exam questions before each exam
+- Include at least one full 3-hour simulation per course
+- Every study session must include a Past Exam block
+- Focus on exam performance, not just understanding
+
+Past Exam Tracking:
+For each question:
+- Course
+- Year / Session
+- Question number
+- Topic / Subtopic
+- Seen / Unseen
+- Correct / Incorrect
+- Reasoning quality
+- Fragile / Stable
+- Needs revisit
+
+Performance Goals:
+- High accuracy under exam conditions
+- Strong reasoning clarity
+- Fast recognition of patterns
+- Elimination of recurring mistakes

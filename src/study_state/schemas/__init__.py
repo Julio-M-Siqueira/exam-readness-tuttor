@@ -1,0 +1,53 @@
+"""Pydantic schemas for external interfaces."""
+
+from study_state.schemas.api import (
+    AddExamRequest,
+    AddExamResponse,
+    CreateCourseRequest,
+    CreateCourseResponse,
+    EndSessionRequest,
+    EndSessionResponse,
+    SnapshotResponse,
+)
+from study_state.schemas.models import (
+    Course,
+    Difficulty,
+    EstimatedStrength,
+    ExamFileRole,
+    ExamRecord,
+    OpenAIFileRef,
+    ParsedSessionUpdate,
+    PastExamQuestion,
+    PastExamStatus,
+    ReasoningQuality,
+    Result,
+    SessionLog,
+    SnapshotData,
+    Stability,
+    TopicState,
+)
+
+__all__ = [
+    "AddExamRequest",
+    "AddExamResponse",
+    "Course",
+    "CreateCourseRequest",
+    "CreateCourseResponse",
+    "Difficulty",
+    "EstimatedStrength",
+    "EndSessionRequest",
+    "EndSessionResponse",
+    "ExamFileRole",
+    "ExamRecord",
+    "OpenAIFileRef",
+    "ParsedSessionUpdate",
+    "PastExamQuestion",
+    "PastExamStatus",
+    "ReasoningQuality",
+    "Result",
+    "SessionLog",
+    "SnapshotResponse",
+    "SnapshotData",
+    "Stability",
+    "TopicState",
+]

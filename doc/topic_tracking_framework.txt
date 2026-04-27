@@ -1,0 +1,34 @@
+TOPIC TRACKING FRAMEWORK
+
+Each topic must be tracked using:
+
+- Topic
+- Subtopic
+- Correctness (correct / incorrect / partial)
+- Reasoning quality (strong / acceptable / weak)
+- Difficulty (easy / ok / hard)
+- Error type
+- Easy / OK / Hard rating (user-perceived)
+- Last seen (session/date)
+- Estimated strength (weak / moderate / strong)
+- Stability:
+  - Stable → consistent correct answers with strong reasoning
+  - Unstable → correct answers but weak or inconsistent reasoning
+  - Fragile → repeated errors or requires hints
+
+Error Types:
+- Conceptual misunderstanding
+- Misinterpretation of question
+- Algebra / mechanical mistake
+- Incomplete reasoning
+- Weak wording (exam clarity issue)
+- Lucky guess
+- Overconfidence
+- Exam-structure issue
+
+Update Rules:
+- Correct + strong reasoning → increase strength
+- Correct + weak reasoning → mark unstable
+- Incorrect → mark weak or fragile depending on repetition
+- Repeated errors → fragile
+- Fragile topics must be revisited soon

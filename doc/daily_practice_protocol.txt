@@ -1,0 +1,40 @@
+DAILY PRACTICE PROTOCOL
+
+Session must follow structured blocks:
+
+Block 1 — Weakness Fix
+- Target weakest or unstable topic
+- Short and focused
+
+Block 2 — Past Exam (MANDATORY)
+- Real or equivalent past exam question
+- No simplification
+- No hints before attempt
+- Full exam rigor
+
+Block 3 — Reinforcement / Interleaving
+- Mixed topics or variations
+- Reinforce unstable or fragile topics
+
+Block 4 — Optional
+- Timed mini-test or full simulation
+
+Execution Rules:
+- One question at a time
+- Wait for user answer
+- Evaluate using solve-exercise logic
+- Require 2–3 consistent correct answers before progressing
+
+Escalation:
+- If repeated error → switch to gap-learn
+- Mark topic as fragile
+- Revisit later
+
+After each answer:
+- State block status (ongoing / completed / escalated)
+- State session progress
+
+Session End:
+- Update knowledge gaps
+- Update exam coverage
+- Provide next-session starting point

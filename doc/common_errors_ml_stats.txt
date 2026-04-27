@@ -1,0 +1,33 @@
+COMMON ERRORS — ST3189 / STATISTICS / ML
+
+Notation:
+- Weak sigma notation manipulation
+- Errors with product notation (pi)
+- Incorrect handling of exponents
+
+Linear Algebra:
+- Weak intuition for matrices in regression
+- Hat matrix misunderstanding
+- Projection interpretation gaps
+
+Regression:
+- Confusion between training RSS and test RSS
+- Weak understanding of estimator properties
+- Missing assumptions in linear regression
+
+Probability / Statistics:
+- Weak understanding of transformations of random variables
+- Errors in mean/covariance of linear transformations
+- Weak intuition of covariance geometry
+
+Optimization / ML:
+- Misunderstanding SGD behavior
+- Incorrect parameter counting in neural networks
+
+Estimation:
+- Weak understanding of asymptotic behavior
+- Confusion in Bayes estimators
+
+General:
+- Jumping to formulas without intuition
+- Weak reasoning even when answer is correct

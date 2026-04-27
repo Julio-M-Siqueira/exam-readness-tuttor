@@ -1,0 +1,500 @@
+COMMON ERRORS — EC1002 UPDATED
+
+Purpose:
+This file tracks recurring EC1002 error patterns observed during practice.
+Use it as a baseline prior for \daily-practice and \knowledge-gaps.
+It is not a full dynamic topic tracker; it should be combined with current performance state.
+
+==================================================
+1. MACROECONOMICS / EXTERNAL SECTOR
+==================================================
+
+Balance of Payments and Fixed Exchange Rates
+
+Recurring past errors:
+- Confusing foreign reserves with selling bonds.
+- Saying the central bank sells bonds instead of selling foreign reserves.
+- Confusing balance of payments deficit with trade deficit.
+- Not clearly separating Current Account, Capital/Financial Account, and overall BOP.
+- Not linking currency pressure to supply/demand in the foreign exchange market.
+
+Improved current state:
+- User now correctly identifies that a BOP deficit creates downward pressure on the domestic currency.
+- User correctly states that, under a fixed exchange rate, the central bank must sell foreign reserves and buy domestic currency.
+- User correctly links this to a reduction in domestic money supply.
+- Latest performance: strong, but still monitor under time pressure.
+
+Exam-grade formulation:
+- “A balance of payments deficit creates excess demand for foreign currency and downward pressure on the domestic currency. To maintain a fixed exchange rate, the central bank sells foreign reserves and buys domestic currency, reducing domestic money supply. If reserves are finite, this cannot continue indefinitely.”
+
+Remaining risk:
+- Regression under pressure into “sell bonds” wording.
+- Overusing “trade deficit” when the question says “balance of payments deficit.”
+
+Status:
+- Strength: strong
+- Stability: unstable-to-stable
+- Revisit frequency: low/medium
+
+
+==================================================
+2. LABOUR MARKET
+==================================================
+
+Substitution Effect vs Income Effect
+
+Recurring errors:
+- Correct intuition but weak exam wording.
+- Explaining opportunity cost imprecisely.
+- Saying “opportunity cost of leisure decreases/increases” without explicitly tying it to forgone wages.
+- Not clearly stating that substitution and income effects work in opposite directions.
+
+Improved current state:
+- User understands that a wage rise increases the opportunity cost of leisure.
+- User understands substitution effect pushes toward more work.
+- User understands income effect may push toward more leisure if leisure is normal.
+
+Exam-grade formulation:
+- “A higher wage increases the opportunity cost of leisure because each hour not worked now involves greater forgone income. The substitution effect therefore encourages the individual to substitute work for leisure, increasing labour supply. The income effect makes the individual effectively richer; if leisure is a normal good, this encourages more leisure and less work. The overall effect is uncertain.”
+
+Remaining risk:
+- Wording is still the problem, not the concept.
+- Needs forced exam-grade rewriting until automatic.
+
+Status:
+- Strength: moderate-to-strong
+- Stability: unstable
+- Error type: weak wording / incomplete reasoning
+- Revisit frequency: medium
+
+
+==================================================
+3. EXTERNALITIES
+==================================================
+
+MPC, MSC, Pigouvian Tax, Quantity Restriction
+
+Recurring errors:
+- Confusing MPC and MSC.
+- Confusing the marginal external cost with total external cost.
+- Confusing Pigouvian tax revenue with total external cost.
+- Saying “tax = 5 per unit” when the intended tax may be a function such as t(q) = 5q.
+- Not clearly distinguishing a scalar per-unit tax from a marginal tax schedule.
+- Misinterpreting MPC' after tax.
+- Weak diagram explanation.
+
+Improved current state:
+- User now understands that the efficient output is where demand/MSB equals MSC.
+- User understands that a quantity restriction can enforce the efficient quantity.
+- User understands Pigouvian tax can decentralize the efficient outcome.
+- User understands that government revenue under a tax is tax per unit at the efficient output times efficient quantity, not automatically equal to total external cost.
+
+Exam-grade formulation:
+- “The competitive market chooses output where demand equals MPC, ignoring the marginal external cost. The socially efficient output is where demand equals MSC = MPC + MEC. A Pigouvian tax equal to the marginal external cost at the efficient output shifts the private marginal cost curve so that private decision-makers choose the socially efficient quantity.”
+
+Common diagram requirement:
+- Label demand/MSB.
+- Label MPC.
+- Label MSC.
+- Show competitive output Qc where demand = MPC.
+- Show efficient output Q* where demand = MSC.
+- Deadweight loss is the triangle between MSC and demand over the range Q* to Qc.
+
+Remaining risk:
+- Formalization and notation under pressure.
+- Tax function vs tax level remains a high-frequency trap.
+
+Status:
+- Strength: moderate-to-strong
+- Stability: unstable / nearly stable
+- Error type: notation confusion + weak wording
+- Revisit frequency: medium/high until fully stable
+
+
+==================================================
+4. KEYNESIAN MODEL / MULTIPLIER
+==================================================
+
+Multiplier Mechanics
+
+Recurring errors:
+- Sign mistakes in the multiplier denominator.
+- Ignoring tax leakages.
+- Ignoring import leakages.
+- Ignoring income-dependent investment or government expenditure.
+- Incorrect derivative logic when assessing how taxes affect the multiplier.
+- Jumping to a standard multiplier formula when the question has modified functions.
+- Confusing autonomous components with induced components.
+
+Improved current state:
+- User now understands that imports are leakages and reduce the multiplier.
+- User now understands that taxes reduce disposable income and usually reduce the multiplier unless the model includes balanced-budget government spending effects.
+- User has improved intuition on the denominator structure.
+- Algebra precision still requires monitoring.
+
+Exam-grade formulation:
+- “Substitute the behavioural equations into the national income identity, collect all terms involving Y on the left-hand side, and solve for Y. The multiplier is the coefficient on autonomous expenditure. Leakages such as saving, taxation and imports increase the denominator and reduce the multiplier.”
+
+Procedure rule:
+1. Write national income identity.
+2. Substitute C, I, G, NX.
+3. Collect Y terms.
+4. Factor Y.
+5. Solve for Y.
+6. Identify multiplier.
+7. Explain slope/intuition.
+
+Remaining risk:
+- Algebra under pressure.
+- Deriving derivative of multiplier without first defining the denominator clearly.
+- Treating every tax as contractionary even when balanced-budget spending changes the result.
+
+Status:
+- Strength: moderate-to-strong
+- Stability: stable-minus
+- Error type: algebra/mechanical + incomplete reasoning
+- Revisit frequency: medium
+
+
+==================================================
+5. IS CURVE
+==================================================
+
+Derivation, Slope, and Multiplier Link
+
+Recurring errors:
+- Weak derivation logic.
+- Not clearly explaining what determines the slope.
+- Not connecting IS slope to the multiplier and interest sensitivity of investment.
+- Skipping the transformation from Y = A - br multiplier form into r = f(Y).
+- Forgetting how taxes, imports, and automatic stabilizers change the multiplier and therefore the IS slope.
+- Confusing IS-MP with old LM logic.
+
+Current state:
+- Improved recognition of IS structure.
+- Still one of the most important fragile topics.
+- Needs more full derivation under exam pressure.
+
+Exam-grade formulation:
+- “The IS curve shows combinations of output and the real interest rate for which planned expenditure equals output. Since investment falls when the interest rate rises, higher interest rates reduce planned expenditure and equilibrium output, so the IS curve slopes downward. Its slope depends on the interest sensitivity of investment and the size of the multiplier. A larger multiplier makes output more responsive to interest-rate changes, making the IS curve flatter. A smaller multiplier makes the IS curve steeper.”
+
+Procedure rule:
+1. Start from Y = C + I + G + NX if open economy.
+2. Substitute all behavioural equations.
+3. Collect Y terms.
+4. Solve for Y as a function of r.
+5. Rearrange into r as a function of Y if asked about slope.
+6. Explain slope using:
+   - b = interest sensitivity of investment
+   - multiplier denominator
+   - leakages: taxes, imports, saving, automatic stabilizers
+
+Remaining risk:
+- Section B mark loss from incomplete derivation.
+- Not enough exam-grade wording.
+
+Status:
+- Strength: moderate-minus
+- Stability: fragile
+- Error type: incomplete reasoning / exam-structure issue
+- Revisit frequency: high
+
+
+==================================================
+6. SOLOW MODEL
+==================================================
+
+Steady State, Population Growth, and Transition Dynamics
+
+Recurring errors:
+- Confusing population growth rate n with a one-off fall in population/workforce L.
+- Mixing stock changes with growth-rate changes.
+- Confusing short-run movement with long-run steady state.
+- Not clearly distinguishing capital per worker k, output per worker y, and total output Y.
+- Saying “output growth is zero” without specifying output per worker vs total output.
+- Weak explanation of the transition path.
+
+Improved current state:
+- User correctly understands that higher population growth makes the investment requirement line steeper.
+- User correctly states that higher n lowers steady-state k* and y*.
+- User correctly states that at the new steady state output per worker growth is zero.
+- Still needs more precise transition dynamics.
+
+Exam-grade formulation:
+- “In the Solow model, k changes according to Δk = sf(k) - (n + δ)k. The steady state satisfies sf(k*) = (n + δ)k*. If n increases, the investment requirement line becomes steeper, so the new steady-state capital per worker and output per worker are lower. During transition, if the economy starts above the new steady state, investment is insufficient to maintain k, so k and y fall until the new steady state is reached. At the steady state, output per worker no longer grows.”
+
+Diagram requirement:
+- Horizontal axis: capital per worker k.
+- Vertical axis: investment/saving per worker.
+- Draw sf(k), concave.
+- Draw (n + δ)k, linear from origin.
+- Show original k* and new k* after slope change.
+- Explain movement direction.
+
+Remaining risk:
+- Confusing a fall in L with a fall in n.
+- Not separating short-run transition from long-run level.
+- Not specifying “per worker.”
+
+Status:
+- Strength: moderate
+- Stability: unstable
+- Error type: dynamic interpretation / incomplete reasoning
+- Revisit frequency: high/medium
+
+
+==================================================
+7. MONETARY POLICY / INFLATION / UNEMPLOYMENT
+==================================================
+
+Phillips Curve and Natural Rate
+
+Recurring errors:
+- Saying policy affects long-run unemployment without separating short run and long run.
+- Not clearly stating that natural unemployment excludes demand-deficient unemployment.
+- Weak distinction between anticipated and unanticipated inflation costs.
+- Forgetting menu costs and shoe-leather costs for anticipated inflation.
+
+Improved current state:
+- User generally understands that expansionary policy can reduce demand-deficient unemployment in the short run but not the natural rate.
+- User understands long-run unemployment tends to the natural rate.
+
+Exam-grade formulation:
+- “Expansionary fiscal or monetary policy can reduce demand-deficient unemployment in the short run. However, the natural rate consists mainly of frictional and structural unemployment, so it is not reduced by demand-management policy in the long run.”
+
+Remaining risk:
+- Missing named costs or named unemployment types.
+- Too verbal without precise terminology.
+
+Status:
+- Strength: moderate-to-strong
+- Stability: moderately stable
+- Revisit frequency: low/medium
+
+
+==================================================
+8. MARKET STRUCTURE
+==================================================
+
+Monopoly, Bertrand, Cournot, Perfect Competition
+
+Recurring errors:
+- Sometimes using the wrong competition model if wording is not read carefully.
+- Risk of saying firms earn positive profits under Bertrand competition with identical costs.
+- Risk of setting price equal to marginal revenue in monopoly rather than MR = MC.
+- Need to explicitly justify why P = MC under Bertrand with homogeneous goods and identical costs.
+
+Current state:
+- User has not shown major recent weakness, but this is high-frequency exam material.
+
+Exam-grade monopoly formulation:
+- “A monopolist chooses quantity where MR = MC, then charges the price consumers are willing to pay at that quantity from the demand curve.”
+
+Exam-grade Bertrand formulation:
+- “With homogeneous goods and identical marginal costs, price competition drives price to marginal cost. Any firm charging above marginal cost can be undercut; charging below marginal cost causes losses. Therefore, economic profit is zero.”
+
+Status:
+- Strength: unknown-to-moderate
+- Stability: not enough recent data
+- Revisit frequency: medium
+
+
+==================================================
+9. GAME THEORY
+==================================================
+
+Dominant Strategy and Nash Equilibrium
+
+Recurring errors:
+- Risk of confusing dominant strategy with the strategy producing the highest payoff.
+- Risk of confusing best response with dominant strategy.
+- Need to explicitly define dominant strategy and Nash equilibrium in answers.
+
+Current state:
+- Not enough recent project evidence of weakness, but common EC1002 trap.
+
+Exam-grade formulation:
+- “A dominant strategy is a best response regardless of what the other player does. A Nash equilibrium is a strategy profile where each player is playing a best response to the other, so no player has a unilateral incentive to deviate.”
+
+Status:
+- Strength: unknown-to-moderate
+- Stability: unknown
+- Revisit frequency: medium
+
+
+==================================================
+10. PRODUCTION / COSTS / INPUT CHOICE
+==================================================
+
+Isoquants, Isocosts, Returns to Scale, Cost Curves
+
+Recurring errors:
+- Risk of confusing isoquants with isocost curves.
+- Risk of saying isocost curves are convex rather than linear.
+- Risk of not using MRTS = input price ratio when explaining substitution between capital and labour.
+- Risk of confusing economies of scale with diseconomies when interpreting changes in output and average cost.
+- Risk of not connecting input prices to optimal input choice.
+
+Current state:
+- Not recently practiced enough in the project.
+- Should be sampled in interleaving before exam.
+
+Exam-grade formulation:
+- “An isocost curve shows combinations of inputs that cost the same total amount. It is linear, with slope determined by the relative input prices.”
+- “An isoquant shows combinations of inputs that produce the same output.”
+- “The cost-minimising input mix occurs where MRTS equals the input price ratio, unless there is a corner solution.”
+
+Status:
+- Strength: unknown
+- Stability: unknown
+- Revisit frequency: medium/high due to limited recent data
+
+
+==================================================
+11. DEMAND, ELASTICITY, INCOME EFFECTS
+==================================================
+
+Price Elasticity and Income Effects
+
+Recurring errors:
+- Risk of saying a linear demand curve has constant elasticity.
+- Confusing constant slope with constant elasticity.
+- Not defining normal vs inferior goods when answering income-change questions.
+- Weak wording around income effect.
+
+Exam-grade formulation:
+- “A linear demand curve has constant slope, but not constant elasticity, because elasticity depends on both slope and the ratio P/Q, which changes along the curve.”
+- “An income increase raises demand only if the good is normal. If the good is inferior, demand falls.”
+
+Status:
+- Strength: moderate
+- Stability: unknown-to-moderate
+- Revisit frequency: medium
+
+
+==================================================
+12. PUBLIC GOODS / COASE / MARKET FAILURE
+==================================================
+
+Public Goods and Coasian Bargaining
+
+Recurring errors:
+- Risk of saying a tax automatically provides the efficient amount of a public good.
+- Not defining non-rivalry and non-excludability.
+- In Coase questions, not explicitly listing required conditions:
+  - clear property rights
+  - low transaction costs
+  - small number of parties
+  - ability to bargain/enforce agreements
+- Correctly identified free-rider problem after guidance, but wording needs sharpening.
+
+Exam-grade Coase formulation:
+- “Coasian bargaining can internalise an externality if property rights are clearly assigned and transaction costs are low. It is less likely to work when there are many affected parties, coordination problems, free-riding, asymmetric information, or enforcement difficulties.”
+
+Status:
+- Strength: moderate
+- Stability: unstable-to-moderate
+- Revisit frequency: medium
+
+
+==================================================
+13. GENERAL EXAM EXECUTION ERRORS
+==================================================
+
+Weak Exam Wording
+
+Most persistent error:
+- User often has correct intuition but does not express it in exam-grade terms.
+
+Observed patterns:
+- Skipping definitions.
+- Skipping mechanism.
+- Using vague phrases such as “local pressure” instead of “downward pressure on the domestic currency.”
+- Using informal language where precise economic language is needed.
+- Giving directionally correct answers without enough explanation for full marks.
+
+Correction rule:
+Every answer should follow:
+1. Verdict: True / False / Uncertain
+2. Definition or model
+3. Mechanism
+4. Conclusion linked to question wording
+
+Status:
+- Main bottleneck
+- Revisit frequency: every session
+
+
+Incomplete Reasoning
+
+Recurring errors:
+- Jumping to the result without explaining how the model produces it.
+- Not stating assumptions.
+- Not explaining diagram movements.
+- Not identifying whether a change affects a level, slope, intercept, or movement along a curve.
+
+Correction rule:
+Use “because” chains:
+- Shock/change → model object affected → curve/condition changes → equilibrium effect → final answer.
+
+Status:
+- Persistent but improving
+
+
+Overconfidence Under Partial Knowledge
+
+Recurring errors:
+- Correct intuition leads to premature final answer.
+- User sometimes resists correction when wording is ambiguous.
+- Needs distinction between “I knew what I meant” and “examiner can see it clearly.”
+
+Correction rule:
+If answer is correct but wording is weak, mark:
+- Correct final answer
+- Reasoning can be improved
+- Error type: weak wording / incomplete reasoning
+
+Status:
+- Persistent
+
+
+==================================================
+14. CURRENT PRIORITY MAP
+==================================================
+
+Highest Priority:
+1. IS curve derivation and slope intuition
+2. Solow transition dynamics
+3. Externalities tax formalization
+4. Exam-grade wording under pressure
+
+Medium Priority:
+5. Labour supply wording
+6. Keynesian multiplier algebra under pressure
+7. Production/cost/input choice
+8. Market structure
+
+Maintenance:
+9. Balance of payments and fixed exchange rates
+10. Natural rate / Phillips curve
+11. Game theory definitions
+12. Demand and elasticity
+
+==================================================
+15. DAILY PRACTICE USAGE RULE
+==================================================
+
+When \daily-practice starts:
+- Use this file as an error-prior.
+- Use current session performance as stronger evidence than this file.
+- Prioritize fragile and unstable topics.
+- Include at least one past-exam question.
+- If the same error type appears twice, override the plan and target that error immediately.
+
+When \knowledge-gaps runs:
+- Do not treat this file as the current state.
+- Combine:
+  1. this error taxonomy,
+  2. current tracked knowledge state,
+  3. recent answers,
+  4. exam coverage.

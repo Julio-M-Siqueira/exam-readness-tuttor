@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+.uv-cache/
 .coverage
 htmlcov/
 
@@ -15,3 +16,5 @@ htmlcov/
 dist/
 build/
 *.egg-info/
+
+data/
